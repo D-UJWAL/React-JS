@@ -1,0 +1,31 @@
+//Module3-Components in React
+//* What are Components?
+//Components are reusable pieces of UI.Instead of writing everything in one file,
+//We break the UI into small,managable parts.
+//Components are reusable and they have different properties in each components.
+                                _________________________
+//* Why Components?            |________Header___________|
+//                             |          |              |
+//Reusability.                 |          |              |
+//Better Organization          |Slidebar  | Main Content |        
+//Easy to Maintain             |          |              |
+//Scalability                  |__________|______________|
+//Scalability                  |________Footer___________|
+
+//* Advantage of React Component
+//! Reusability
+//You can write a component once and reuse it whereever needed
+//! Maintainability
+//Components are isolated_changes in one dont break others.
+//! Separation of Concerns
+//Each Component handles its own UI,logic and style.
+//! Better Performance with Virtual DOM.
+//React only re_renders the components that change.
+//! Composition
+//Components can be nested inside others to build complex UIs.
+//! Easy to Debug & Understand.
+
+//* Types of Components:
+//React comprises of two components
+//1.Function Components.
+//2.Class Components.
