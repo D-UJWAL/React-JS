@@ -29,3 +29,23 @@
 //React comprises of two components
 //1.Function Components.
 //2.Class Components.
+
+//! Difference Class and Functional Components.
+//
+//Functional Components    |  Class Components 
+//It is easy to create     | Class component is complex to create
+//They are fast in rendering|It Slow in rendering
+//In Functinal we can      |//In class component state should be 
+assign data type value to  |assigned with object only
+the stare                  |
+//Hooks can be used        |// Hooks cannot be used in class 
+
+//Props Intro
+//Props stans for properties.
+//Props are used to pass data from one component to another component in react.
+//They make components:
+//reusable.
+//dynamic.
+//configurable.
+
+//

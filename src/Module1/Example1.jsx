@@ -1,7 +1,7 @@
 function Example1() {
   return (
     <div>
-      <h1>This is Example1 component</h1>
+      <h1>Hello React App</h1>
     </div>
   )
 }

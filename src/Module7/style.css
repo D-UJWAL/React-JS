@@ -1,0 +1,143 @@
+:root{
+  --bg1:#0b1220;
+  --bg2:#111b33;
+  --card:#0f1a31cc;
+  --cardSolid:#0f1a31;
+  --text:#e9f1ff;
+  --muted:#b7c5e6;
+  --accent:#7c3aed;
+  --accent2:#22c55e;
+  --shadow: 0 18px 50px rgba(0,0,0,.35);
+}
+
+/* Scope: keep styling unique to Module7/Ex3 markup */
+.body{
+  min-height:100vh;
+  display:flex;
+  align-items:flex-start;
+  justify-content:center;
+  padding: clamp(18px, 3vw, 34px);
+  color:var(--text);
+  background:
+    radial-gradient(1200px 600px at 15% 10%, rgba(124,58,237,.35), transparent 60%),
+    radial-gradient(800px 500px at 85% 20%, rgba(34,197,94,.25), transparent 55%),
+    linear-gradient(180deg, var(--bg1), var(--bg2));
+}
+
+.body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background-image:
+    radial-gradient(rgba(255,255,255,.06) 1px, transparent 1px);
+  background-size: 26px 26px;
+  opacity:.35;
+  pointer-events:none;
+}
+
+.bb{
+  position:relative;
+  width:min(1100px, 100%);
+  display:flex;
+  flex-wrap:wrap;
+  gap:18px;
+  justify-content:center;
+  padding: 18px;
+  border-radius: 22px;
+  background: rgba(9, 14, 28, .35);
+  border: 1px solid rgba(255,255,255,.10);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+  animation: bbIn .6s ease both;
+}
+
+@keyframes bbIn{
+  from{ transform: translateY(10px); opacity:0; }
+  to{ transform: translateY(0); opacity:1; }
+}
+
+/* Each category wrapper is a direct child <div> */
+.bb > div{
+  flex: 1 1 320px;
+  max-width: 520px;
+  border-radius: 18px;
+  padding: 16px 16px 14px;
+  background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+  border: 1px solid rgba(255,255,255,.12);
+  box-shadow: 0 10px 28px rgba(0,0,0,.25);
+  transition: transform .22s ease, border-color .22s ease, background .22s ease;
+}
+
+.bb > div:hover{
+  transform: translateY(-3px);
+  border-color: rgba(124,58,237,.45);
+  background: linear-gradient(180deg, rgba(124,58,237,.16), rgba(34,197,94,.06));
+}
+
+.bb > div h2{
+  margin: 0 0 10px;
+  font-size: clamp(18px, 2.4vw, 22px);
+  letter-spacing: .2px;
+  color: rgba(233,241,255,.98);
+  text-transform: uppercase;
+  font-weight: 800;
+}
+
+.bb > div h2::after{
+  content:"";
+  display:block;
+  margin-top: 8px;
+  height: 2px;
+  width: 64px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+}
+
+.bb > div h4{
+  margin: 10px 0 8px;
+  font-size: 14px;
+  color: var(--muted);
+  font-weight: 700;
+  letter-spacing: .2px;
+  background: rgba(124,58,237,.10);
+  border: 1px solid rgba(124,58,237,.25);
+  padding: 7px 10px;
+  border-radius: 999px;
+  display:inline-block;
+}
+
+.bb img{
+  width: 100%;
+  max-width: 240px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.14);
+  box-shadow: 0 12px 28px rgba(0,0,0,.25);
+  transition: transform .22s ease, filter .22s ease;
+}
+
+/* Ensure each item block aligns nicely */
+.bb > div > div{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:8px;
+  padding: 10px 0;
+}
+
+.bb > div > div + div{
+  border-top: 1px dashed rgba(255,255,255,.12);
+}
+
+.bb > div > div:hover img{
+  transform: scale(1.04);
+  filter: saturate(1.15) contrast(1.05);
+}
+
+/* Responsive tweaks */
+@media (max-width: 520px){
+  .bb{ padding: 14px; }
+  .bb img{ max-width: 100%; }
+}
+
