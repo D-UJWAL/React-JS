@@ -16,8 +16,6 @@ function Inlinevari() {
 let style1={
     color:'blue',
     fontSize:'30px'
-    
-
 }
 
 

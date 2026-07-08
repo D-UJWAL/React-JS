@@ -7,7 +7,6 @@ function ProductCard() {
             pname:"SmartPhone",price:129999,rating:3.8,
             description:"A phone is a portable communication device that allows voice, text, and multimedia communication, ranging from basic feature phones to advanced smartphones",
            stock:true
-
         }
     )
     let Product2Change=()=>{
@@ -51,5 +50,4 @@ setData({
     </div>
   )
 }
-
 export default ProductCard

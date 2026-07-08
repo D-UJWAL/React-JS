@@ -8,9 +8,9 @@ function Parent() {
       
     <div>
     <h1>Parent Component</h1>
-    <child name={raj} age={22} condition={true}/>
-    <child name={raj} age={22} condition={true}/>
-    <child name={raj} age={22} condition={true}/>
+    <Child name={name} age={age} condition={condition} />
+    <Child name={name} age={age} condition={condition} />
+    <Child name={name} age={age} condition={condition} />
     </div>
   )
 }

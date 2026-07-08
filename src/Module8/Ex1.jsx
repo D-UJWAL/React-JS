@@ -1,4 +1,4 @@
-import React from 'react'
+import React, { useState } from 'react'
 
 function Ex1() {
     const[state,setState]=useState(100)
